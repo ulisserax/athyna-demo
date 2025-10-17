@@ -1,0 +1,11 @@
+{
+  "validUser": {
+    "email": "put-your-email-here",
+    "password": "put-your-password-here",
+    "name": "put-your-name-here"
+  },
+  "invalidUser": {
+    "email": "invalid@noway.com",
+    "password": "wrongpassword"
+  }
+}
